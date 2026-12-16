@@ -21,7 +21,7 @@ The first topic is a full **Odoo 20 development course**:
 - 34 chapters in 8 units, from ERP basics to deploying on production.
 - A hospital management system built step by step across the chapters.
 - 8 hands-on projects and a capstone.
-- Reference code in 3 modules, tested on Odoo 20 (31 passing tests).
+- Reference code in 3 modules, tested on Odoo 20.
 
 More topics are on the way.
 
